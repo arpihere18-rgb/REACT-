@@ -28,12 +28,14 @@ import DisplayShare from './components/DisplayShare'
 import DisplayCounter from './components/DisplayCounter'
 import ShareCounter from './components/ShareCounter'
 import Registration from './components/Registration'
+import FruitArray from './components/FruitArray'
+import AddFruitArray from './components/AddFruitArray'
+import DeleteArray from './components/DeleteArray'
+import ObjectState from './components/ObjectState'
+import RegistrationObject from './components/RegistrationObject'
 
 function App() {
 
-  function handleClick() {
-    alert("Form is Submitted")
-  }
 
   // const [name, setName] = useState("")
   // const [age, setAge] = useState("")
@@ -138,10 +140,18 @@ function App() {
 
 
 
-      <ShareCounter />
+      {/* <ShareCounter />
 
       <Registration />
+{/* <FruitArray /> */}
 
+      {/* <AddFruitArray /> */}
+
+      {/* <DeleteArray /> */}
+
+      {/* <ObjectState /> */}
+
+      <RegistrationObject />
 
 
     </>
