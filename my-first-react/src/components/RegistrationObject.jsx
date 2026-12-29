@@ -7,8 +7,6 @@ function RegistrationObject() {
     name: "",
     age: "",
     Email: "",
-    city: "Butwal",
-    faculty: "BSC CSIT"
   })
 
   function handleClick(e) {
@@ -60,16 +58,14 @@ function RegistrationObject() {
           required
         />
 
-        <h1>Display The Profile</h1>
 
         <button type="submit">Submit Form</button>
 
+        <h1>Display The Profile</h1>
         <div>
           <h2>Name : {user.name}</h2>
           <h2>Age : {user.age}</h2>
           <h2>Email : {user.Email}</h2>
-          <h2>City : {user.city}</h2>
-          <h2>Faculty : {user.faculty}</h2>
         </div>
 
       </form>

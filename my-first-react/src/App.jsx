@@ -33,6 +33,10 @@ import AddFruitArray from './components/AddFruitArray'
 import DeleteArray from './components/DeleteArray'
 import ObjectState from './components/ObjectState'
 import RegistrationObject from './components/RegistrationObject'
+import WithOutDependency from './components/WithOutDependency'
+import EmptyDependency from './components/EmptyDependency'
+import WithDependency from './components/WithDependency'
+import Displaynameinconsole from './components/Displaynameinconsole'
 
 function App() {
 
@@ -151,9 +155,14 @@ function App() {
 
       {/* <ObjectState /> */}
 
-      <RegistrationObject />
+      {/* <RegistrationObject /> */}
 
+      {/* <WithOutDependency />
 
+      <EmptyDependency /> */}
+
+      {/* <WithDependency /> */}
+      <Displaynameinconsole />
     </>
   )
 }
